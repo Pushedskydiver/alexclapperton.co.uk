@@ -1,0 +1,67 @@
+{
+	"color": {
+		"surface": {
+			"page": {
+				"$type": "color",
+				"$value": "{color.red.50}",
+				"$description": "Page background."
+			},
+			"raised": {
+				"$type": "color",
+				"$value": "{color.red.200}",
+				"$description": "Cards and raised panels on the page."
+			},
+			"accent": {
+				"$type": "color",
+				"$value": "{color.red.700}",
+				"$description": "Filled actions (ButtonLink)."
+			},
+			"accent-hover": {
+				"$type": "color",
+				"$value": "{color.red.800}",
+				"$description": "Filled actions on hover."
+			}
+		},
+		"text": {
+			"default": {
+				"$type": "color",
+				"$value": "{color.plum.900}",
+				"$description": "Body text and headings."
+			},
+			"muted": {
+				"$type": "color",
+				"$value": "{color.plum.600}",
+				"$description": "Secondary text, meta, captions. AA on page and raised."
+			},
+			"accent": {
+				"$type": "color",
+				"$value": "{color.red.700}",
+				"$description": "Links and highlighted words. AA on page and raised."
+			},
+			"on-accent": {
+				"$type": "color",
+				"$value": "{color.white}",
+				"$description": "Text on surface.accent."
+			}
+		},
+		"border": {
+			"subtle": {
+				"$type": "color",
+				"$value": "{color.plum.200}",
+				"$description": "Hairlines and dividers. Decorative: no contrast target."
+			},
+			"strong": {
+				"$type": "color",
+				"$value": "{color.plum.500}",
+				"$description": "Borders that identify a control. 3:1 on page."
+			}
+		},
+		"focus": {
+			"ring": {
+				"$type": "color",
+				"$value": "{color.red.700}",
+				"$description": "Focus outline. 3:1 against page and raised."
+			}
+		}
+	}
+}

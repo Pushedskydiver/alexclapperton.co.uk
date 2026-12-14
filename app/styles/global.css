@@ -1,0 +1,56 @@
+@layer reset, tokens, base, components, utilities;
+
+@import './tokens.css' layer(tokens);
+
+@layer reset {
+	*,
+	*::before,
+	*::after {
+		box-sizing: border-box;
+	}
+
+	body {
+		margin: 0;
+	}
+
+	img,
+	svg {
+		display: block;
+		max-inline-size: 100%;
+		block-size: auto;
+	}
+}
+
+@layer base {
+	:root {
+		color-scheme: light dark;
+	}
+
+	@view-transition {
+		navigation: auto;
+	}
+
+	body {
+		background-color: var(--color-surface-page);
+		color: var(--color-text-default);
+		font-family: var(--font-family-sans);
+		font-size: var(--text-primary-200-font-size);
+		line-height: var(--text-primary-200-line-height);
+	}
+
+	a {
+		color: var(--color-text-accent);
+		text-underline-offset: 0.2em;
+	}
+
+	:focus-visible {
+		outline: var(--focus-width) solid var(--color-focus-ring);
+		outline-offset: var(--focus-offset);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		@view-transition {
+			navigation: none;
+		}
+	}
+}

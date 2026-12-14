@@ -1,0 +1,139 @@
+{
+	"space": {
+		"100": {
+			"$type": "dimension",
+			"$value": {
+				"value": 4.0,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 4.5,
+						"unit": "px"
+					}
+				}
+			}
+		},
+		"200": {
+			"$type": "dimension",
+			"$value": {
+				"value": 8.0,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 9.0,
+						"unit": "px"
+					}
+				}
+			}
+		},
+		"300": {
+			"$type": "dimension",
+			"$value": {
+				"value": 12.0,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 13.5,
+						"unit": "px"
+					}
+				}
+			}
+		},
+		"400": {
+			"$type": "dimension",
+			"$value": {
+				"value": 16,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 18,
+						"unit": "px"
+					}
+				}
+			}
+		},
+		"500": {
+			"$type": "dimension",
+			"$value": {
+				"value": 24.0,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 27.0,
+						"unit": "px"
+					}
+				}
+			}
+		},
+		"600": {
+			"$type": "dimension",
+			"$value": {
+				"value": 32,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 36,
+						"unit": "px"
+					}
+				}
+			}
+		},
+		"700": {
+			"$type": "dimension",
+			"$value": {
+				"value": 48,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 54,
+						"unit": "px"
+					}
+				}
+			}
+		},
+		"800": {
+			"$type": "dimension",
+			"$value": {
+				"value": 64,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 72,
+						"unit": "px"
+					}
+				}
+			}
+		},
+		"900": {
+			"$type": "dimension",
+			"$value": {
+				"value": 96,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 108,
+						"unit": "px"
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,65 +1,57 @@
-[![Netlify Status](https://api.netlify.com/api/v1/badges/c83fbc0c-462f-4d64-810c-7470afc73313/deploy-status)](https://app.netlify.com/sites/quizzical-leavitt-1e7adc/deploys)
-
 # alexclapperton.co.uk
 
-This site is built with [Eleventy](https://www.11ty.dev/docs/) and [Netlify](https://netlify.com) using the following stack:
+Alex Clapperton's personal site, v3. Three pages (Home, Uses and a 404),
+prerendered to static HTML. Home and Uses ship no JavaScript at all.
 
-- [Nunjucks](https://mozilla.github.io/nunjucks/) (Template language used in Eleventy)
-- [Contenful](https://www.contentful.com/) (Headless CMS)
-- [Tailwind CSS](https://tailwindcss.com/) (Utility-first CSS framework)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Webpack](https://webpack.js.org/) (Module bundler)
+The plan, the decisions and the reasons for them are in
+[docs/rebuild/spec.md](docs/rebuild/spec.md). Read that first.
 
----
+## Getting started
 
-## Developing locally
-
-### Install dependencies
+You need Node 24 (`nvm use` reads `.nvmrc`).
 
 ```bash
 npm install
+npm run dev
 ```
 
-### Run the site locally
-
-Use the Netlify CLI to inject environment variables stored against the Netlify site — no local `.env` file needed!
-
-```bash
-netlify dev
-```
-
-### Required environment variables
-
-- `CONTENTFUL_ACCESS_TOKEN`
-- `CONTENTFUL_ENVIRONMENT`
-- `CONTENTFUL_SPACE_ID`
-- `FAUNADB_ADMIN_SECRET`
-- `FAUNADB_SERVER_SECRET`
-- `GCM_API_KEY`
-- `VAPID_PRIVATE_KEY`
-- `VAPID_PUBLIC_KEY`
+`npm install` also turns on the Git hooks: a pre-commit check of the staged
+files, and a commit message check.
 
 ## Commands
 
-### Development
+| Command                                  | What it does                                                      |
+| ---------------------------------------- | ----------------------------------------------------------------- |
+| `npm run dev`                            | Builds the tokens, then starts the dev server                     |
+| `npm run build`                          | Builds the site into `build/client`, the folder Netlify publishes |
+| `npm run check`                          | Formatting, lint and type checks (Vite+: Oxfmt, Oxlint, tsrs)     |
+| `npm run lint:css`                       | Stylelint: logical properties, camelCase classes, no raw colours  |
+| `npm test`                               | Unit and component tests, including colour contrast on the tokens |
+| `npm run test:e2e`                       | Playwright with axe, in light, dark and phone. Run `build` first  |
+| `npm run tokens`                         | Builds `app/styles/tokens.css` from `tokens/`                     |
+| `npm run new:c -- --name x`              | A shared component in `app/components/x/`                         |
+| `npm run new:c -- --name x --route home` | A component only Home uses, in `app/routes/home/components/x/`    |
+| `npm run new:r -- --name x`              | A new page at `/x`, added to the routes and the prerender list    |
 
-- `npm run webpack:dev`: Compiles Tailwind CSS and Typescript in development mode and listens for changes to CSS and TypeScript files
-- `npm run eleventy:dev`: Spins up local environment of eleventy and listens for changes to Nunjucks files and other assets
-- `npm run dev`: Concurrently runs `webpack:dev` and `eleventy:dev` to spin up local environment
-- `netlify dev`: Spins up local Netlify dev environment to allow the use of Netlify features. [Netlify CLI](https://docs.netlify.com/cli/get-started/) is needed to run this command.
+To test the redirects, run the end-to-end tests against a Netlify deploy
+preview: `BASE_URL=https://deploy-preview-1--<site>.netlify.app npm run test:e2e`.
 
-### Production
+## Where things live
 
-- `npm run webpack:prod`: Compiles Tailwind CSS and Typescript ready for production
-- `npm run eleventy:prod`: Compiles Nunjucks files ready for production
-- `npm run build`: Command used in Netlify to run `webpack:prod` and `eleventy:prod`
+```
+app/
+  root.tsx          The HTML shell. Ships React only for routes that ask
+  routes.ts         The route list
+  routes/<page>/    A page, its styles, tests and the parts only it uses
+  components/<x>/   Parts two or more pages use
+  styles/           global.css (layers, reset, base); tokens.css is generated
+  test/             Test setup and the axe helper
+tokens/             Design tokens (DTCG): the only place colours and sizes live
+public/             Copied as is: /j/, the service worker kill switch, redirects
+generators/         Templates for new:c and new:r
+tests/e2e/          Playwright tests and the static server they run against
+```
 
-## Latest articles
+## Commits
 
-<!-- BLOG-POST-LIST:START -->
-- [How to build an accessible accordion with and without JavaScript](https://www.alexclapperton.co.uk/articles/2022/how-to-build-an-accessible-accordion-with-and-without-javascript/)
-- [A brief introduction on using CSS Grid](https://www.alexclapperton.co.uk/articles/2018/a-brief-introduction-on-using-css-grid/)
-- [The digital industry: A developers perspective](https://www.alexclapperton.co.uk/articles/2016/the-digital-industry-a-developers-perspective/)
-- [Performance and optimisation: Getting your website up to speed](https://www.alexclapperton.co.uk/articles/2016/performance-and-optimisation-getting-your-website-up-to-speed/)
-- [Working with Grid: The holy grail of CSS layout](https://www.alexclapperton.co.uk/articles/2017/working-with-grid-the-holy-grail-of-css-layout/)
-<!-- BLOG-POST-LIST:END -->
+`type: #12 - <gitmoji> Subject`, for example `feat: #12 - ✨ Add the site header`.

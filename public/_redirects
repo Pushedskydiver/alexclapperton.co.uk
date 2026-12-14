@@ -1,0 +1,21 @@
+# Old domains
+https://quizzical-leavitt-1e7adc.netlify.com/*  https://www.alexclapperton.co.uk/:splat  301!
+https://alexclapperton.com/*                    https://www.alexclapperton.com/:splat    301!
+
+# Retired pages (spec §2)
+/about-me       /#about     301
+/contact        /#contact   301
+/portfolio      /           301
+/portfolio/*    /           301
+/articles       /           301
+/articles/*     /           301
+/topics         /           301
+/topics/*       /           301
+/offline        /           301
+
+# Gone for good
+/feed.xml       /404/   410
+/api/*          /404/   410
+
+# Everything else gets the 404 page, with a 404 status
+/*              /404/   404

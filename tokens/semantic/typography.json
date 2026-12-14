@@ -1,0 +1,118 @@
+{
+	"text": {
+		"primary": {
+			"800": {
+				"$type": "typography",
+				"$value": {
+					"fontFamily": "{font.family.sans}",
+					"fontSize": "{font.size.800}",
+					"fontWeight": "{font.weight.bold}",
+					"lineHeight": "{font.line-height.tight}",
+					"letterSpacing": "{font.letter-spacing.tighter}"
+				},
+				"$description": "Largest. Typical use: the name on Home."
+			},
+			"700": {
+				"$type": "typography",
+				"$value": {
+					"fontFamily": "{font.family.sans}",
+					"fontSize": "{font.size.700}",
+					"fontWeight": "{font.weight.bold}",
+					"lineHeight": "{font.line-height.tight}",
+					"letterSpacing": "{font.letter-spacing.tighter}"
+				},
+				"$description": "Typical use: page titles."
+			},
+			"600": {
+				"$type": "typography",
+				"$value": {
+					"fontFamily": "{font.family.sans}",
+					"fontSize": "{font.size.600}",
+					"fontWeight": "{font.weight.bold}",
+					"lineHeight": "{font.line-height.snug}",
+					"letterSpacing": "{font.letter-spacing.tight}"
+				},
+				"$description": "Typical use: section titles."
+			},
+			"500": {
+				"$type": "typography",
+				"$value": {
+					"fontFamily": "{font.family.sans}",
+					"fontSize": "{font.size.500}",
+					"fontWeight": "{font.weight.semibold}",
+					"lineHeight": "{font.line-height.snug}",
+					"letterSpacing": "{font.letter-spacing.tight}"
+				},
+				"$description": "Typical use: large callouts."
+			},
+			"400": {
+				"$type": "typography",
+				"$value": {
+					"fontFamily": "{font.family.sans}",
+					"fontSize": "{font.size.400}",
+					"fontWeight": "{font.weight.semibold}",
+					"lineHeight": "{font.line-height.snug}",
+					"letterSpacing": "{font.letter-spacing.tight}"
+				},
+				"$description": "Typical use: sub-titles, card titles."
+			},
+			"300": {
+				"$type": "typography",
+				"$value": {
+					"fontFamily": "{font.family.sans}",
+					"fontSize": "{font.size.300}",
+					"fontWeight": "{font.weight.regular}",
+					"lineHeight": "{font.line-height.normal}",
+					"letterSpacing": "{font.letter-spacing.normal}"
+				},
+				"$description": "Typical use: intro paragraphs."
+			},
+			"200": {
+				"$type": "typography",
+				"$value": {
+					"fontFamily": "{font.family.sans}",
+					"fontSize": "{font.size.200}",
+					"fontWeight": "{font.weight.regular}",
+					"lineHeight": "{font.line-height.relaxed}",
+					"letterSpacing": "{font.letter-spacing.normal}"
+				},
+				"$description": "The base size. Typical use: running text."
+			},
+			"100": {
+				"$type": "typography",
+				"$value": {
+					"fontFamily": "{font.family.sans}",
+					"fontSize": "{font.size.100}",
+					"fontWeight": "{font.weight.regular}",
+					"lineHeight": "{font.line-height.normal}",
+					"letterSpacing": "{font.letter-spacing.normal}"
+				},
+				"$description": "Typical use: footer, fine print."
+			}
+		},
+		"secondary": {
+			"200": {
+				"$type": "typography",
+				"$value": {
+					"fontFamily": "{font.family.mono}",
+					"fontSize": "{font.size.200}",
+					"fontWeight": "{font.weight.regular}",
+					"lineHeight": "{font.line-height.relaxed}",
+					"letterSpacing": "{font.letter-spacing.normal}"
+				},
+				"$description": "Typical use: code blocks."
+			},
+			"100": {
+				"$type": "typography",
+				"$value": {
+					"fontFamily": "{font.family.mono}",
+					"fontSize": "{font.size.100}",
+					"fontWeight": "{font.weight.medium}",
+					"lineHeight": "{font.line-height.normal}",
+					"letterSpacing": "{font.letter-spacing.wide}"
+				},
+				"$description": "Typical use: eyebrows, dates, metadata, inline code."
+			}
+		}
+	}
+}

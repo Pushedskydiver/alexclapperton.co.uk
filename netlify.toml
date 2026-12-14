@@ -1,0 +1,7 @@
+[build]
+command = "npm run build"
+# Only the static files. The server build exists for prerendering only.
+publish = "build/client"
+
+[build.environment]
+NODE_VERSION = "24"

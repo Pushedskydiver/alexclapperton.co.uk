@@ -1,0 +1,137 @@
+{
+	"space": {
+		"page-inline": {
+			"$type": "dimension",
+			"$value": {
+				"value": 20,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 64,
+						"unit": "px"
+					}
+				}
+			},
+			"$description": "Left and right page padding."
+		},
+		"section-block": {
+			"$type": "dimension",
+			"$value": {
+				"value": 64,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 128,
+						"unit": "px"
+					}
+				}
+			},
+			"$description": "Space between page sections."
+		},
+		"stack": {
+			"$type": "dimension",
+			"$value": {
+				"value": 16,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 18,
+						"unit": "px"
+					}
+				}
+			},
+			"$description": "Default gap between stacked elements."
+		},
+		"stack-loose": {
+			"$type": "dimension",
+			"$value": {
+				"value": 32,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 36,
+						"unit": "px"
+					}
+				}
+			},
+			"$description": "Gap between groups."
+		},
+		"inline": {
+			"$type": "dimension",
+			"$value": {
+				"value": 12,
+				"unit": "px"
+			},
+			"$extensions": {
+				"co.alexclapperton.fluid": {
+					"max": {
+						"value": 13.5,
+						"unit": "px"
+					}
+				}
+			},
+			"$description": "Gap between inline items such as links in a row."
+		}
+	},
+	"size": {
+		"measure": {
+			"$type": "dimension",
+			"$value": {
+				"value": 65,
+				"unit": "ch"
+			},
+			"$description": "Longest line of running text."
+		},
+		"content": {
+			"$type": "dimension",
+			"$value": {
+				"value": 1120,
+				"unit": "px"
+			},
+			"$description": "Widest the content column gets."
+		},
+		"target": {
+			"$type": "dimension",
+			"$value": {
+				"value": 44,
+				"unit": "px"
+			},
+			"$description": "Minimum touch target."
+		}
+	},
+	"radius": {
+		"control": {
+			"$type": "dimension",
+			"$value": "{radius.200}",
+			"$description": "Buttons and inputs."
+		},
+		"card": {
+			"$type": "dimension",
+			"$value": "{radius.300}",
+			"$description": "Cards and images."
+		}
+	},
+	"focus": {
+		"width": {
+			"$type": "dimension",
+			"$value": "{border.width.300}",
+			"$description": "Focus outline width."
+		},
+		"offset": {
+			"$type": "dimension",
+			"$value": {
+				"value": 3,
+				"unit": "px"
+			},
+			"$description": "Gap between an element and its focus outline."
+		}
+	}
+}

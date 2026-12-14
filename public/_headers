@@ -1,0 +1,14 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Hashed by Vite, so they never change
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# The kill switch must always be fresh
+/sw.js
+  Cache-Control: no-cache
+
+/j/*
+  X-Robots-Tag: noindex, nofollow

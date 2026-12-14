@@ -1,0 +1,21 @@
+.swatches {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+	gap: var(--space-stack);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.swatch {
+	display: flex;
+	align-items: center;
+	gap: var(--space-inline);
+}
+
+.chip {
+	inline-size: 3rem;
+	block-size: 3rem;
+	border: var(--border-width-100) solid var(--color-border-subtle);
+	border-radius: var(--radius-control);
+}
