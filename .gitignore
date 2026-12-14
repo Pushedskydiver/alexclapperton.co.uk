@@ -25,3 +25,4 @@ playwright-report
 
 # Vite+ hook dispatcher, made by `vp config`
 .vite-hooks/_
+.vscode/
